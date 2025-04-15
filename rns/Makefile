@@ -1,8 +1,8 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=reticulum
-PKG_VERSION:=0.9.3
-PKG_RELEASE:=14
+PKG_VERSION:=0.9.4
+PKG_RELEASE:=0
 
 PKG_LICENSE:=MIT
 PKG_LICENSE_FILES:=LICENSE
@@ -211,14 +211,14 @@ endef
 define Download/rns
 	URL:=https://github.com/markqvist/Reticulum/releases/download/$(PKG_VERSION)
 	FILE:=rns-$(PKG_VERSION)-py3-none-any.whl
-	HASH:=0270c988a2b898b28348cd78138667115d4ef3f7e09c86531baaefbee35ef851
+	HASH:=737294f29e013f9fa9c8c1326006d0547497607156828fee3dc2a0d3ddd754e7
 endef
 $(eval $(call Download,rns))
 
 define Download/rnspure
 	URL:=https://github.com/markqvist/Reticulum/releases/download/$(PKG_VERSION)
 	FILE:=rnspure-$(PKG_VERSION)-py3-none-any.whl
-	HASH:=eee1a6c4c9c0f04bb17b12b8fb37b9c4cec12a99c87a046730eb7c9a6ffd999f
+	HASH:=0bd8a908af115c27733484853d779574d6383ebc1d78160e5a72c14ed9692a13
 endef
 $(eval $(call Download,rnspure))
 
